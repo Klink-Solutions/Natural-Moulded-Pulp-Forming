@@ -61,6 +61,7 @@ Four starter recipes, each sized to make a part of about **100 g oven-dry**. Ful
 | 2 | Cardboard, alginate and calcium chloride | Cardboard | Alginate coat, then calcium chloride, for water resistance |
 | 3 | Leaf | Maple leaves | None, untreated |
 | 4 | Leaf+ | Maple leaves | Baking soda bath first |
+| 5 | Leaf+ Tested | Linden leaves | Baking soda bath + PVA glue |
 
 ## Research
 
