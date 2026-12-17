@@ -1,12 +1,13 @@
 # Natural Moulded Pulp Forming: Recipes <sub> Subject to testing. </sub>
 
-Four base recipes for pressing natural fibres in a 3D printed 3-part mould (base, wall, press). Every recipe is estiamted to make a part of about **100 g oven-dry**. Every amount below is **subject to testing**
+Four base recipes, plus one hand-tested recipe, for pressing natural fibres in a 3D printed 3-part mould (base, wall, press). Every base recipe is estiamted to make a part of about **100 g oven-dry**. Every amount below is **subject to testing**
 ## Quick links
 
 - [Recipe 1: Cardboard and rice starch](#recipe-1-cardboard-and-rice-starch)
 - [Recipe 2: Reinforced Cardboard,(alginate and calcium chloride)](#recipe-2-cardboard-alginate-and-calcium-chloride)
 - [Recipe 3: Leaf ](#recipe-3-leaf)
 - [Recipe 4: Leaf+ ](#recipe-4-leaf+)
+- [Recipe 5: Leaf, baking soda simmer (tested)](#recipe-5-leaf-baking-soda-simmer-tested)
 
 
 ## Recipes at a glance
@@ -17,6 +18,7 @@ Four base recipes for pressing natural fibres in a 3D printed 3-part mould (base
 | 2 | Cardboard, alginate and calcium chloride | Cardboard | Rice paste | Alginate coat, then calcium chloride |
 | 3 | Leaf, no pretreatment | Maple leaves | Rice paste | None |
 | 4 | Leaf+, baking soda bath | Maple leaves | Rice paste | Baking soda bath |
+| 5 | Leaf, baking soda simmer (tested) | Leaves | Cornstarch and glue | Baking soda simmer, then baked |
 
 * Quantities are adjusted by moisture content to achieve desired approximate dry mass
 
@@ -34,6 +36,7 @@ Four base recipes for pressing natural fibres in a 3D printed 3-part mould (base
 - Paintbrush (Recipe 2)
 - Containers for soaking and dipping
 - Gloves and eye protection (Recipe 2)
+- Cooking oil and cling film (Recipe 5)
 
 ## Materials
 
@@ -41,8 +44,11 @@ Four base recipes for pressing natural fibres in a 3D printed 3-part mould (base
 | --- | --- | --- |
 | Uncoated cardboard | 1, 2 | No gloss or labels[^1] |
 | White rice, cooked | 1, 2, 3, 4 | short-grain or long-grain [^1] |
-| Leaves, fallen & dried | 3, 4 | Clean, preferably away from streets and other heavily polluted areas|
-| Baking soda (sodium bicarbonate) | 3 | |
+| Leaves, fallen & dried | 3, 4, 5 | Clean, preferably away from streets and other heavily polluted areas|
+| Baking soda (sodium bicarbonate) | 4, 5 | |
+| Cornstarch | 5 | |
+| Glue (binder) | 5 | |
+| Cooking oil or cling film | 5 | To line the mould |
 | Sodium alginate | 2 | Food grade  |
 | Glycerol | 2 | |
 | Calcium chloride | 2 | |
@@ -191,6 +197,40 @@ That is about 85 g of treated leaf and 15 g of starch
 
 - 25% starch (83 g cooked rice).
 - Half leaf and half cardboard at 10% starch.
+
+## Recipe 5: Leaf, baking soda simmer (tested)
+100% leaf, simmered with baking soda, washed, then packed and baked. This is the method from the first hand-tested batch. **Tested once, results to be added.**
+
+| Ingredient | Amount |
+| --- | --- |
+| Dried leaves, crushed by hand | 1 L, slightly compacted |
+| Baking soda | 1 tbsp |
+| Water for the simmer | Just enough to cover the leaves |
+| Cornstarch | A bit, only if the pulp is still wet |
+| Glue (binder) | PVA about 15 ml|
+| Cooking oil or cling film | To line the mould |
+
+
+### Instructions
+
+1. Crush the dried leaves by hand and measure out 1 L, slightly compacted.
+2. Bring the leaves to the boil, then simmer for 1 hour with the baking soda, with just enough water to cover them. Stir occasionally.
+3. Strain, then wash the leaves until the liquid runs clear and is not too slimy.
+4. Oil the mould. Use cling film in sensitive areas.
+5. Blend with a little water, or none, until it forms a consistent pulp.
+6. Spread the pulp out in a thin sheet and let it dry for a day.
+7. If it is still a bit wet, mix in a bit of cornstarch, along with the glue.
+8. Pack the pulp into the mould a bit at a time, starting from the bottom.
+9. Clamp the mould for 1 day.
+10. Remove the top of the mould and let the part air dry for a day.
+11. Bake at 50 °C for 1 hour with the PETG insert still in.
+12. Take the insert out and bake at 150 °C for 1 hour.
+
+### Notes
+
+- This is close to Recipe 4, but with a 1 hour simmer, with a cornstarch and glue binder, and a baking stage.
+- The PETG insert comes out before the 150 °C step because PETG softens well below that temperature.
+
 
 
 
